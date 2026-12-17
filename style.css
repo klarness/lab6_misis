@@ -1,0 +1,58 @@
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  background: #fff3f4 radial-gradient(#efd6db 0.8px, transparent 1px) center / 18px 18px;
+  color: #482433;
+  font: 16px/1.5 -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+}
+main { width: min(660px, 92%); margin: clamp(24px, 5vh, 60px) auto 80px }
+header { text-align: center }
+header svg { width: 100px; display: block; margin: auto }
+h1 { margin: 6px 0 30px; font-size: clamp(26px, 5vw, 46px); line-height: 1.15; letter-spacing: -.055em; color: #761d40 }
+form, li {
+  background: #fffefd;
+  border: 1px solid #efd6dc;
+  border-radius: 20px;
+  box-shadow: 0 10px 32px #8523470c;
+}
+form { overflow: hidden; padding: 0 var(--pad) var(--pad); --pad: clamp(18px, 4vw, 32px) }
+form::before {
+  content: "";
+  display: block;
+  margin: 0 calc(-1 * var(--pad)) 26px;
+  height: 8px;
+  background: repeating-linear-gradient(-50deg, #ed91aa 0 11px, transparent 11px 22px, #ffd1db 22px 33px, transparent 33px 44px);
+}
+label, footer { display: flex; align-items: center; justify-content: space-between }
+label { font-weight: 600; margin-bottom: 8px }
+label:not(:first-child), footer { margin-top: 20px }
+span, output { font-size: 13px; font-weight: 400; color: #80616e }
+input, textarea {
+  display: block;
+  width: 100%;
+  background: #fffbfb;
+  border: 1px solid #e8d5db;
+  border-radius: 12px;
+  font: inherit;
+  color: inherit;
+  padding: 12px 15px;
+  resize: vertical;
+}
+::placeholder { color: #967e87 }
+:focus-visible { outline: 2px solid #ce517c; outline-offset: 2px }
+[aria-invalid=true] { border-color: #b62045 }
+small { color: #ad143b; display: block }
+small:not(:empty) { margin-top: 6px }
+button { cursor: pointer; font: inherit; border: 0; background: none; color: #aa234f; padding: 4px }
+footer button { background: #ad2353; color: white; padding: 12px 24px; border-radius: 30px; font-weight: 600 }
+footer button:hover { background: #86183e }
+button svg { width: 19px; vertical-align: middle; margin-left: 8px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round }
+h2 { display: flex; align-items: center; gap: 10px; font-size: 22px; letter-spacing: -.035em; margin: 32px 0 16px }
+#count { padding: 3px 10px; border-radius: 20px; background: #ffdce6; color: #902149; font-weight: 600 }
+ul { padding: 0; margin: 0 }
+section > p { text-align: center; color: #80616e; border: 1px dashed #deb5c1; padding: 26px; border-radius: 18px; background: #ffffff70 }
+ul:not(:empty) + p { display: none }
+li { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: center; margin-bottom: 12px; padding: 18px 22px; overflow-wrap: anywhere }
+li p { grid-column: 1 / -1; margin: 0; white-space: pre-wrap }
+li button { font-size: 14px }
+li button:hover { text-decoration: underline }

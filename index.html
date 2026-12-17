@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Доска комментариев</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <svg viewBox="0 0 120 90" aria-hidden="true">
+        <g transform="rotate(-12 60 45)" stroke="#922a50" stroke-width="2" stroke-linejoin="round">
+          <rect x="20" y="19" width="80" height="54" rx="4" fill="#ffc6d4"/>
+          <path d="M21 71 60 40 99 71" fill="#ffdae2"/>
+          <path d="M21 21 55 49Q60 53 65 49L99 21" fill="#fff3f4"/>
+          <path d="M60 58C35 44 55 35 60 44C65 35 85 44 60 58Z" fill="#be2352"/>
+        </g>
+        <path fill="#b92351" d="M103 2q1 11 9 12-8 1-9 12-1-11-9-12 8-1 9-12M12 12q1 7 6 8-5 1-6 8-1-7-6-8 5-1 6-8"/>
+      </svg>
+      <h1>Доска комментариев</h1>
+    </header>
+    <form novalidate>
+      <label for="name">Имя <span>2–30 символов</span></label>
+      <input id="name" required placeholder="Как вас зовут?" aria-describedby="nameError">
+      <small id="nameError" role="alert"></small>
+      <label for="message">Комментарий <span>1–200 символов</span></label>
+      <textarea id="message" rows="4" required placeholder="Напишите пару слов…" aria-describedby="messageError"></textarea>
+      <small id="messageError" role="alert"></small>
+      <footer>
+        <output for="message">0 / 200</output>
+        <button>Добавить <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 18-7-7 18-3-8zM11 13 21 3"/></svg></button>
+      </footer>
+    </form>
+    <section>
+      <h2>Комментарии <span id="count" aria-live="polite">0</span></h2>
+      <ul></ul>
+      <p>Пока нет комментариев</p>
+    </section>
+  </main>
+</body>
+</html>
